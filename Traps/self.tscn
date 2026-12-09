@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cjpy0rq4uin2e"]
+
+[ext_resource type="Script" uid="uid://bfirkovk45rah" path="res://scripts/SelfDestroy.gd" id="1_5ea0y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xepy2"]
+size = Vector2(64, 16)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_qc24j"]
+a = Vector2(64, 32)
+b = Vector2(128, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1143796513]
+script = ExtResource("1_5ea0y")
+stay_duration = 0.2
+respawn_delay = 1.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2129780384]
+offset_left = 64.0
+offset_top = 32.0
+offset_right = 128.0
+offset_bottom = 48.0
+color = Color(0.3372549, 0.34901962, 0.3254902, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2101669195]
+position = Vector2(96, 40)
+shape = SubResource("RectangleShape2D_xepy2")
+
+[node name="TriggerZone" type="Area2D" parent="." unique_id=1102345795]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerZone" unique_id=2127112455]
+position = Vector2(0, -2)
+shape = SubResource("SegmentShape2D_qc24j")
+
+[connection signal="body_entered" from="TriggerZone" to="." method="_on_trigger_zone_body_entered"]

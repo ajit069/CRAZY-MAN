@@ -1,0 +1,282 @@
+[gd_scene format=3 uid="uid://c40h3k72f0iop"]
+
+[ext_resource type="Script" uid="uid://cdnthpboepr3y" path="res://scripts/main_menu.gd" id="1_y3rsq"]
+[ext_resource type="AudioStream" uid="uid://cnwbhqteuuy6" path="res://Sounds/universfield-click-button-140881.mp3" id="3_2c0fd"]
+[ext_resource type="Texture2D" uid="uid://186srx07nyqv" path="res://Images/delete.png" id="3_86ub1"]
+[ext_resource type="FontFile" uid="uid://cfaqbllo0ohc1" path="res://Images/boldpixels.ttf" id="4_glbon"]
+[ext_resource type="AudioStream" uid="uid://dsnjpykpbya6g" path="res://Sounds/bgm.wav" id="4_qoevi"]
+[ext_resource type="Script" uid="uid://caue4xpisrreg" path="res://scripts/audio_control.gd" id="4_wap3p"]
+[ext_resource type="Script" uid="uid://bt2nk374gmy31" path="res://scripts/fullscreen_control.gd" id="5_hujht"]
+[ext_resource type="Script" uid="uid://bw3xebodvl37f" path="res://scripts/sfx_control.gd" id="6_oblsg"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_jix8l"]
+load_path = "res://.godot/imported/WCP_1.png-2c2dd8a46d4cf03214c394e0f6fa19d4.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7vrkn"]
+load_path = "res://.godot/imported/WCP_4.png-77a416d1d5a8f6cb84b06e93eb649ea1.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fu7sn"]
+load_path = "res://.godot/imported/WCP_5.png-5ba128dd606396477a0e60170bbfcfa3.ctex"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y3rsq"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q0qhi"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7e1wf"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qoevi"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_04uvd"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k1wkt"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wap3p"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2c0fd"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hujht"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2lp6h"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hlwc3"]
+bg_color = Color(0.75, 0.1425, 0.1425, 1)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_qoevi"]
+thickness = 6
+
+[node name="Main Menu" type="Control" unique_id=1708571423]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y3rsq")
+
+[node name="BG" type="TextureRect" parent="." unique_id=46975579]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CompressedTexture2D_jix8l")
+
+[node name="BG1" type="TextureRect" parent="BG" unique_id=1477891602]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CompressedTexture2D_7vrkn")
+
+[node name="BG1_1" type="TextureRect" parent="BG/BG1" unique_id=921266807]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 8.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CompressedTexture2D_fu7sn")
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=50497793]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 440.0
+offset_top = 304.0
+offset_right = -442.0
+offset_bottom = -152.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="play" type="Button" parent="Buttons" unique_id=773335532]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.34117648, 0.34117648, 0.34117648, 1)
+theme_override_colors/font_pressed_color = Color(0.12156863, 0.1254902, 0.105882354, 1)
+theme_override_colors/font_hover_color = Color(0.62352943, 0.54901963, 0.6666667, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.12156863, 0.1254902, 0.105882354, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/line_spacing = 16
+theme_override_fonts/font = ExtResource("4_glbon")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_y3rsq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_q0qhi")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7e1wf")
+text = "PLAY"
+
+[node name="settings" type="Button" parent="Buttons" unique_id=566526684]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
+theme_override_colors/font_pressed_color = Color(0.12156863, 0.12156863, 0.12156863, 1)
+theme_override_colors/font_hover_color = Color(0.62352943, 0.54901963, 0.6666667, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.12156863, 0.1254902, 0.105882354, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/line_spacing = 16
+theme_override_fonts/font = ExtResource("4_glbon")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_qoevi")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_04uvd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_k1wkt")
+text = "SETTINGS"
+
+[node name="quit" type="Button" parent="Buttons" unique_id=1319970958]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0.12156863, 0.1254902, 0.105882354, 1)
+theme_override_colors/font_hover_color = Color(0.62352943, 0.54901963, 0.6666667, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.12156863, 0.1254902, 0.105882354, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/line_spacing = 16
+theme_override_fonts/font = ExtResource("4_glbon")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_wap3p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_2c0fd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hujht")
+text = "QUIT"
+
+[node name="Title" type="Label" parent="." unique_id=1395678600]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -156.0
+offset_right = 197.0
+offset_bottom = -58.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = 0
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_constants/shadow_outline_size = 3
+theme_override_fonts/font = ExtResource("4_glbon")
+theme_override_font_sizes/font_size = 77
+text = "CRAZY MAN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ConfirmationDialog" type="ConfirmationDialog" parent="." unique_id=39625045]
+oversampling_override = 1.0
+position = Vector2i(0, 36)
+size = Vector2i(252, 100)
+dialog_text = "Are you sure you want to quit?"
+
+[node name="Set_Panel" type="Panel" parent="." unique_id=693362797]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.2777778
+anchor_top = 0.37037036
+anchor_right = 0.7222222
+anchor_bottom = 0.79012346
+offset_left = 64.0
+offset_top = 16.000015
+offset_right = -64.0
+offset_bottom = -40.0
+
+[node name="Label" type="Label" parent="Set_Panel" unique_id=1543292914]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -88.0
+offset_top = -100.0
+offset_right = 92.0
+offset_bottom = -25.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_glbon")
+theme_override_font_sizes/font_size = 40
+text = "SETTINGS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="Set_Panel" unique_id=398507730]
+layout_mode = 0
+offset_left = 352.0
+offset_right = 872.0
+offset_bottom = 520.0
+scale = Vector2(0.06, 0.06)
+theme_override_styles/pressed = SubResource("StyleBoxFlat_2lp6h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hlwc3")
+icon = ExtResource("3_86ub1")
+
+[node name="AudioControl" type="HSlider" parent="Set_Panel" unique_id=1215629362]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 80.0
+offset_right = 320.0
+offset_bottom = 104.0
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_qoevi")
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("4_wap3p")
+audio_bus_name = "Music"
+
+[node name="Fullscreen Control" type="CheckButton" parent="Set_Panel" unique_id=918732071]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 104.0
+offset_right = 320.0
+offset_bottom = 152.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_glbon")
+theme_override_font_sizes/font_size = 25
+text = "Fullscreen"
+script = ExtResource("5_hujht")
+
+[node name="SFX Control" type="HSlider" parent="Set_Panel" unique_id=2008280713]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 152.0
+offset_right = 320.0
+offset_bottom = 176.0
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_qoevi")
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("6_oblsg")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=894089624]
+stream = ExtResource("4_qoevi")
+autoplay = true
+bus = &"Music"
+
+[node name="click" type="AudioStreamPlayer2D" parent="." unique_id=2007469572]
+position = Vector2(440, 304)
+stream = ExtResource("3_2c0fd")
+bus = &"SFX"
+
+[connection signal="pressed" from="Buttons/play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Buttons/settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="Buttons/quit" to="." method="_on_quit_pressed"]
+[connection signal="confirmed" from="ConfirmationDialog" to="." method="_on_confirmation_dialog_confirmed"]
+[connection signal="pressed" from="Set_Panel/Button" to="." method="_on_button_pressed"]
+[connection signal="value_changed" from="Set_Panel/AudioControl" to="Set_Panel/AudioControl" method="_on_value_changed"]
+[connection signal="toggled" from="Set_Panel/Fullscreen Control" to="Set_Panel/Fullscreen Control" method="_on_toggled"]
+[connection signal="value_changed" from="Set_Panel/SFX Control" to="Set_Panel/SFX Control" method="_on_value_changed"]

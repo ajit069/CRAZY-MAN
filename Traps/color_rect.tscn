@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://tgrg221igc4v"]
+
+[ext_resource type="Script" uid="uid://bysxsgdb3d4lk" path="res://scripts/color_rect.gd" id="1_k6uy7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xepy2"]
+size = Vector2(80, 16)
+
+[node name="ColorRect" type="ColorRect" unique_id=1449577823]
+offset_left = 384.0
+offset_top = 128.0
+offset_right = 448.0
+offset_bottom = 144.0
+color = Color(0.3372549, 0.34901962, 0.3254902, 1)
+script = ExtResource("1_k6uy7")
+
+[node name="trigger" type="Area2D" parent="." unique_id=1979730632]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="trigger" unique_id=388930159]
+position = Vector2(32, -24)
+shape = SubResource("RectangleShape2D_xepy2")
+
+[connection signal="body_entered" from="trigger" to="." method="_on_trigger_body_entered"]

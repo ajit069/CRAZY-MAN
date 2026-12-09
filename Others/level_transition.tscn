@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://7juh60fwe5ad"]
+
+[ext_resource type="PackedScene" uid="uid://uwygge4tm1p" path="res://Others/escape.tscn" id="2_qy5jy"]
+[ext_resource type="FontFile" uid="uid://cfaqbllo0ohc1" path="res://Images/boldpixels.ttf" id="2_wdl4q"]
+
+[node name="ColorRect" type="ColorRect" unique_id=710795662]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1682179427]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 192.0
+offset_right = 832.0
+offset_bottom = 448.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/paragraph_spacing = -1
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/shadow_outline_size = 4
+theme_override_fonts/font = ExtResource("2_wdl4q")
+theme_override_font_sizes/font_size = 60
+text = " NEW LEVELS 
+COMING SOON"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" parent="." unique_id=52723103 instance=ExtResource("2_qy5jy")]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 48.0
+offset_bottom = 32.0

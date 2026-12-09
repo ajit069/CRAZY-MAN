@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://757weri0o15"]
+
+[ext_resource type="Script" uid="uid://bbp16cl0cr2ul" path="res://scripts/escape.gd" id="1_orl8u"]
+[ext_resource type="Texture2D" uid="uid://be1s6i7dspu0o" path="res://Images/esc.png" id="2_eoqkv"]
+[ext_resource type="AudioStream" uid="uid://cnwbhqteuuy6" path="res://Sounds/universfield-click-button-140881.mp3" id="3_hect7"]
+
+[node name="Button" type="Button" unique_id=52723103]
+offset_left = 6.0
+offset_top = 3.0
+offset_right = 14.0
+offset_bottom = 11.0
+script = ExtResource("1_orl8u")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=741927928]
+layout_mode = 0
+offset_left = -6.0
+offset_top = -7.0
+offset_right = 47.0
+offset_bottom = 40.0
+texture = ExtResource("2_eoqkv")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="click" type="AudioStreamPlayer2D" parent="." unique_id=1405904863]
+stream = ExtResource("3_hect7")
+bus = &"SFX"
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://vl3vsaw6q4wn"]
+
+[ext_resource type="Script" uid="uid://74r02pldfomc" path="res://scripts/next_level.gd" id="1_qku3t"]
+[ext_resource type="AudioStream" uid="uid://b16ig6yiqfnjl" path="res://Sounds/universfield-level-up-191997.mp3" id="2_72lkq"]
+[ext_resource type="Texture2D" uid="uid://c4cetmtufh2ko" path="res://Images/Purple Portal Sprite Sheet.png" id="2_b8kqa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tb674"]
+atlas = ExtResource("2_b8kqa")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_boesg"]
+atlas = ExtResource("2_b8kqa")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tv7vy"]
+atlas = ExtResource("2_b8kqa")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhhm1"]
+atlas = ExtResource("2_b8kqa")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xrcsk"]
+atlas = ExtResource("2_b8kqa")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kh7un"]
+atlas = ExtResource("2_b8kqa")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4a7bn"]
+atlas = ExtResource("2_b8kqa")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4yyfa"]
+atlas = ExtResource("2_b8kqa")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xepy2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tb674")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_boesg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tv7vy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fhhm1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xrcsk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kh7un")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4a7bn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4yyfa")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qc24j"]
+radius = 4.0
+height = 32.0
+
+[node name="nextLVL" type="Area2D" unique_id=1086334814 groups=["Player"]]
+collision_layer = 0
+audio_bus_override = true
+audio_bus_name = &"SFX"
+script = ExtResource("1_qku3t")
+portal_sound = ExtResource("2_72lkq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=471746809]
+texture_filter = 1
+position = Vector2(512.9709, 249.25417)
+rotation = -3.1415925
+scale = Vector2(1.4783067, 0.828)
+sprite_frames = SubResource("SpriteFrames_xepy2")
+autoplay = "default"
+frame_progress = 0.24882835
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1958115599]
+position = Vector2(513, 246)
+shape = SubResource("CapsuleShape2D_qc24j")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

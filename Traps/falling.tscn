@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://lo5vlonhbucx"]
+
+[ext_resource type="Script" uid="uid://dkei2o2u4i0cn" path="res://scripts/falling.gd" id="1_yn22w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yn22w"]
+size = Vector2(8, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xepy2"]
+size = Vector2(32, 256)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1050901458]
+script = ExtResource("1_yn22w")
+fall_delay = 0.0
+
+[node name="TriggerArea" type="Area2D" parent="." unique_id=2037578988]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerArea" unique_id=1003745867]
+position = Vector2(315, 157)
+shape = SubResource("RectangleShape2D_yn22w")
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=675965101]
+offset_left = 320.0
+offset_top = 192.0
+offset_right = 352.0
+offset_bottom = 448.0
+color = Color(0.3372549, 0.34901962, 0.3254902, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=688391943]
+position = Vector2(336, 320)
+shape = SubResource("RectangleShape2D_xepy2")

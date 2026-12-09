@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://kxhglw0i4thp"
+path="res://.godot/imported/Video Project 7.mp3-6b5b01c467600356c8c2b1d671823dd4.mp3str"
+
+[deps]
+
+source_file="res://Sounds/Video Project 7.mp3"
+dest_files=["res://.godot/imported/Video Project 7.mp3-6b5b01c467600356c8c2b1d671823dd4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

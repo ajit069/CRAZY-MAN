@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cdnas3plp0g2b"]
+
+[ext_resource type="Script" uid="uid://bbu7uyvobxppa" path="res://scripts/spikes2.gd" id="1_7cvcs"]
+[ext_resource type="Texture2D" uid="uid://dsqrd0ljk5ws" path="res://Images/UI/16-bit-spike-Sheet.png" id="2_2olfq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xepy2"]
+size = Vector2(12.5, 48)
+
+[node name="Spikes" type="Node2D" unique_id=394454720]
+script = ExtResource("1_7cvcs")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=546370804]
+position = Vector2(285, 180)
+texture = ExtResource("2_2olfq")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1395511228]
+position = Vector2(301, 180)
+texture = ExtResource("2_2olfq")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=712021203]
+position = Vector2(269, 180)
+texture = ExtResource("2_2olfq")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1694109020]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1564714507]
+polygon = PackedVector2Array(268, 174, 270, 174, 277, 186, 284, 174, 286, 174, 293, 185, 300, 174, 302, 174, 311, 189, 259, 189)
+
+[node name="trigger" type="Area2D" parent="." unique_id=1745945930]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="trigger" unique_id=472763455]
+position = Vector2(249, 165)
+shape = SubResource("RectangleShape2D_xepy2")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="trigger" to="." method="_on_trigger_body_entered"]

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://b5qf2gr4xxhtc"]
+
+[ext_resource type="Script" uid="uid://btudyjcibsixq" path="res://scripts/bigspikes.gd" id="1_ioyjp"]
+[ext_resource type="Texture2D" uid="uid://dsqrd0ljk5ws" path="res://Images/UI/16-bit-spike-Sheet.png" id="2_swbia"]
+[ext_resource type="PackedScene" uid="uid://dmepaaullcuwv" path="res://Traps/spikes.tscn" id="3_66bcl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fj68v"]
+size = Vector2(244, 13.75)
+
+[node name="Spikes" type="Node2D" unique_id=394454720]
+script = ExtResource("1_ioyjp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=546370804]
+position = Vector2(285, 180)
+texture = ExtResource("2_swbia")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1395511228]
+position = Vector2(301, 180)
+texture = ExtResource("2_swbia")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=712021203]
+position = Vector2(269, 180)
+texture = ExtResource("2_swbia")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1694109020]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1564714507]
+polygon = PackedVector2Array(268, 174, 270, 174, 277, 186, 284, 174, 286, 174, 293, 185, 300, 174, 302, 174, 311, 189, 259, 189)
+
+[node name="Spikes" parent="." unique_id=645430108 instance=ExtResource("3_66bcl")]
+position = Vector2(96, 0)
+
+[node name="Spikes2" parent="." unique_id=1512744653 instance=ExtResource("3_66bcl")]
+position = Vector2(144, 0)
+
+[node name="Spikes3" parent="." unique_id=867635043 instance=ExtResource("3_66bcl")]
+position = Vector2(192, 0)
+
+[node name="Spikes4" parent="." unique_id=1835703642 instance=ExtResource("3_66bcl")]
+position = Vector2(48, 0)
+
+[node name="trigger" type="Area2D" parent="." unique_id=1332322945]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="trigger" unique_id=1477643940]
+position = Vector2(381, 161.875)
+shape = SubResource("RectangleShape2D_fj68v")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="trigger" to="." method="_on_trigger_body_entered"]
